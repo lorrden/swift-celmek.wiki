@@ -77,9 +77,40 @@ From Meeus (second edition) we have:
   - [ ] Example 9.b
   - [ ] Example 9.c
 - Ch 10: Dynamical Time and Universal Time
+  - [ ] Equation 10.1
+  - [ ] Equation 10.2
+  - [ ] Example 10.a
+  - [ ] Table 10.A
+  - [ ] Example 10.b
 - Ch 11: The Earth's Globe
+  - [ ] p sin/cos phi prime calculation
+  - [ ] Example 11.a
+  - [ ] Parallel of latitude radius
+  - [ ] Radius of curvature of meridian at latitude
+  - [ ] Example 11.b
+  - [ ] Equation 11.1
+  - [ ] Equation 11.2
+  - [ ] Equation 11.3
+  - [ ] Higher accuracy algorithm on p85
+  - [ ] Example 11.c
 - Ch 12: Sidereal Time at Greenwich
-- Ch 13: Transformation  of Coordinates
+  - [ ] Equation 12.1
+  - [ ] Equation 12.2
+  - [ ] Equation 12.3
+  - [ ] Equation 12.4
+  - [ ] Example 12.a
+  - [ ] Example 12.b
+- Ch 13: Transformation of Coordinates
+  - [ ] Local hour angle from sidereal time and right ascension
+  - [ ] Eq 13.1 and 13.2 equatorial to ecliptical
+  - [ ] Eq 13.3 and 13.4 ecliptical to equatorial
+  - [ ] Eq 13.5 and 13.6 local horizontal coordinates
+  - [ ] Horizontal to equatorial
+  - [ ] Eq 13.7 and 13.8 equatorial to galactic
+  - [ ] Galactic to equatorial
+  - [ ] Example 13.a
+  - [ ] Example 13.b
+  - [ ] Exercise on p96
 - Ch 14: The Parallactic Angle, and three other Topics
 - Ch 15: Rising, Transit, and Setting
 - Ch 16: Atmospheric Refraction
