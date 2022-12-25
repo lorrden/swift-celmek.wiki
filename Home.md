@@ -44,6 +44,10 @@ From Meeus (second edition) we have:
   - [ ] Example 4.c
   - [ ] Example 4.d
 - Ch 5: Iteration
+  - [ ] Example 5.a
+  - [ ] Example 5.b
+  - [ ] Example 5.c
+  - [ ] Example 5.d
 - Ch 6: Sorting Numbers
 - Ch 7: Julian Day
 - Ch 8: Date of Easter
