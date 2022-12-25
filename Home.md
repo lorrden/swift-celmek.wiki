@@ -50,6 +50,25 @@ From Meeus (second edition) we have:
   - [ ] Example 5.d
 - Ch 6: Sorting Numbers
 - Ch 7: Julian Day
+  - [ ] General remarks examples for tests
+  - [ ] Calculation of the JD: Gregorian 
+  - [ ] Calculation of the JD: Julian
+  - [ ] Example 7.a
+  - [ ] Example 7.b
+  - [ ] Example dates on p62
+  - [ ] Julian day at Jan 0.0
+  - [ ] Leap years: Gregorian
+  - [ ] Leap years: Julian
+  - [ ] MJD
+  - [ ] Calendar date from the JD
+  - [ ] Example 7.c
+  - [ ] Example 7.d
+  - [ ] Day of the week
+  - [ ] Example 7.e
+  - [ ] Day of the year
+  - [ ] Example 7.f
+  - [ ] Example 7.g
+  - [ ] Month and day from day of year
 - Ch 8: Date of Easter
 - Ch 9: Jewish and Moslem Calendars
 - Ch 10: Dynamical Time and Universal Time
