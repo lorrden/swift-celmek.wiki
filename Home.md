@@ -184,12 +184,34 @@ From Meeus (second edition) we have:
   - [ ] Higher accuracy
   - [ ] Example 25.b
 - Ch 26: Rectangular Coordinates of the Sun
+  - [ ] Reference to the mean equinox of the date
+  - [ ] Example 26.a
+  - [ ] Reference to the standard equinox of J2000.0
+  - [ ] Reference to the mean equinox of B1950.0
+  - [ ] Reference to any other mean equinox
+  - [ ] Example 26.b
 - Ch 27: Equinoxes and Solstices
+  - [ ] Example 27.a
 - Ch 28: Equation of Time
+  - [ ] Example 28.a
+  - [ ] Example 28.b
 - Ch 29: Ephemeris for Physical Observations of the Sun
+  - [ ] Example 29.a
+  - [ ] Example 29.b
 - Ch 30: Equation of Kepler
+  - [ ] First method
+  - [ ] Example 30.a
+  - [ ] Second method
+  - [ ] Example 30.b
+  - [ ] Third method
+  - [ ] Fourth method
 - Ch 31: Elements of the Planetary Orbits
+  - [ ] Example 31.a
+  - [ ] Table 31.A
+  - [ ] Table 31.B
 - Ch 32: Positions of the Planets
+  - [ ] Example 32.a
+  - [ ] Example 32.b
 - Ch 33: Elliptic Motion
 - Ch 34: Parabolic Motion
 - Ch 35: Near-parbolic Motion
