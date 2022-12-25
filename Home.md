@@ -70,7 +70,12 @@ From Meeus (second edition) we have:
   - [ ] Example 7.g
   - [ ] Month and day from day of year
 - Ch 8: Date of Easter
+  - [ ] Gregorian Easter
+  - [ ] Julian Easter
 - Ch 9: Jewish and Moslem Calendars
+  - [ ] Example 9.a
+  - [ ] Example 9.b
+  - [ ] Example 9.c
 - Ch 10: Dynamical Time and Universal Time
 - Ch 11: The Earth's Globe
 - Ch 12: Sidereal Time at Greenwich
