@@ -15,9 +15,34 @@ These algoritms are implemented
 From Meeus (second edition) we have:
 
 - Ch 1: Hints and Tips
+  - [ ] Example 1.a: Right ascensions / hour angle conversion
+  - [ ] Negative angles
 - Ch 2: About Accuracy
+  - [ ] Mean geometric longitude of the Sun
+  - [ ] Mean longitude of the Moon (see Ch 47)
 - Ch 3: Interpolation
+  - [ ] Equation 3.3: Interpolation formula
+  - [ ] Example 3.a: Interpolation
+  - [ ] Example 3.b: Interpolation
+  - [ ] Example 3.c: Interpolation
+  - [ ] Example 3.d: Interpolation
+  - [ ] Equation 3.8: Five tabular values
+  - [ ] Example 3.e: Interpolation
+  - [ ] Equation 3.12: Interpolation to halves
+  - [ ] Example 3.f: Interpolation
+  - [ ] Equation 3.13: Lagrange's interpolation formula
+  - [ ] Example 3.g: Interpolation
 - Ch 4: Curve Fitting
+  - [ ] Equation 4.1: Linear equation
+  - [ ] Equation 4.2: Least squares
+  - [ ] Example 4.a
+  - [ ] Equation 4.3: Correlation coefficient
+  - [ ] Example 4.b
+  - [ ] Equation 4.5: Quadratic curve fitting
+  - [ ] Equation 4.6: Quadratic curve fitting
+  - [ ] Equation 4.7: General curve fitting
+  - [ ] Example 4.c
+  - [ ] Example 4.d
 - Ch 5: Iteration
 - Ch 6: Sorting Numbers
 - Ch 7: Julian Day
