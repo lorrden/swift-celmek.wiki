@@ -112,17 +112,77 @@ From Meeus (second edition) we have:
   - [ ] Example 13.b
   - [ ] Exercise on p96
 - Ch 14: The Parallactic Angle, and three other Topics
+  - [ ] Equation 14.1
+  - [ ] Equation 14.2
+  - [ ] Equation 14.3
+  - [ ] Example 14.a
+  - [ ] Ecliptic and Equator
+  - [ ] Diurnal path and Horizon
 - Ch 15: Rising, Transit, and Setting
+  - [ ] Equation 15.1
+  - [ ] Equation 15.2
+  - [ ] Example 15.a
 - Ch 16: Atmospheric Refraction
+  - [ ] Equation 16.1
+  - [ ] Equation 16.2
+  - [ ] Equation 16.3
+  - [ ] Equation 16.4
+  - [ ] Example 16.a
 - Ch 17: Angular Separation
+  - [ ] Equation 17.1
+  - [ ] Equation 17.2
+  - [ ] Equation 17.3
+  - [ ] Equation 17.4
+  - [ ] Example 17.a
+  - [ ] Exercise 1 on p110
+  - [ ] Exercise 2 on p110-111
+  - [ ] Equation 17.5
+  - [ ] Example 17.b
+  - [ ] Relative position angle
 - Ch 18: Planetary Conjunctions
+  - [ ] Example 18.a
 - Ch 19: Bodies in Straight Line
+  - [ ] Example 19.a
 - Ch 20: Smallest Circle containing three Celestial Bodies
+  - [ ] Equation 20.1
+  - [ ] Example 20.a
+  - [ ] Exercise on p128
+  - [ ] Example 20.b
+  - [ ] Example 20.c
 - Ch 21: Precession
+  - [ ] Equation 21.1
+  - [ ] Example 21.a
+  - [ ] Besselian and Julian Year
+  - [ ] Rigorous method
+  - [ ] Example 21.b
+  - [ ] Using ecliptical coordinates
+  - [ ] Example 21.c
+  - [ ] Table 21.A
+  - [ ] Old precessional elements
+  - [ ] Motion in space
+  - [ ] Example 21.d
 - Ch 22: Nutation and the Obliquity of the Ecliptic
+  - [ ] Equation 22.1 Julian centuries from epoch J2000
+  - [ ] Obliquity of the ecliptic
+  - [ ] Example 22.a
 - Ch 23: Apparent Place of a Star
+  - [ ] Effect of nutation
+  - [ ] Effect of aberration
+  - [ ] Example 23.a
+  - [ ] Ron-Vondrak aberration
+  - [ ] Example 23.b
 - Ch 24: Reduction of Ecliptical Elements from one Equinox to anther one
+  - [ ] Example 24.a
+  - [ ] Example 24.b
+  - [ ] Example 24.c
 - Ch 25: Solar Coordinates
+  - [ ] Eq 25.2: Geometric mean longitude of the Sun
+  - [ ] Eq 25.3: Mean anomaly of the Sun
+  - [ ] Eq 25.4: Earth orbit eccentricity
+  - [ ] Eq 25.5: Sun radius vector
+  - [ ] Example 25.a
+  - [ ] Higher accuracy
+  - [ ] Example 25.b
 - Ch 26: Rectangular Coordinates of the Sun
 - Ch 27: Equinoxes and Solstices
 - Ch 28: Equation of Time
