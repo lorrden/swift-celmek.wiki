@@ -213,13 +213,78 @@ From Meeus (second edition) we have:
   - [ ] Example 32.a
   - [ ] Example 32.b
 - Ch 33: Elliptic Motion
+  - [ ] First Method
+    - [ ] Eq 33.1
+    - [ ] Eq 33.2
+    - [ ] Eq 33.3
+    - [ ] Eq 33.4
+    - [ ] Eq 33.5
+    - [ ] Example 33.a
+  - [ ] Second Method
+    - [ ] Eq 33.6
+    - [ ] Eq 33.7
+    - [ ] Eq 33.8
+    - [ ] Eq 33.9
+    - [ ] Eq 33.10
+    - [ ] Eq 33.11
+    - [ ] Eq 33.12
+    - [ ] Eq 33.13
+    - [ ] Eq 33.14
+    - [ ] Example 33.b
+  - [ ] Heliocentric ecliptical coordinates
+  - [ ] Equation of the center
+  - [ ] Velocity in an elliptic orbit
+  - [ ] Length of the ellipse
 - Ch 34: Parabolic Motion
+  - [ ] Eq 34.1
+  - [ ] Eq 34.2
+  - [ ] Eq 34.3
+  - [ ] Eq 34.4
+  - [ ] Eq 34.5
+  - [ ] Eq 34.6
+  - [ ] Example 34.a
 - Ch 35: Near-parbolic Motion
+  - [ ] Eq 35.1
 - Ch 36: The Calculation of some Planetary Phenomena
+  - [ ] Table 36.A
+  - [ ] Eq 36.1
+  - [ ] Example 36.a
+  - [ ] Example 36.b
+  - [ ] Example 36.c
+  - [ ] Example 36.d
+  - [ ] Exercises on p255
+  - [ ] Table 36.B
+  - [ ] Table 36.C
+  - [ ] Table 36.D
 - Ch 37: Pluto
+  - [ ] Eq 37.1
+  - [ ] Table 37.A
+  - [ ] Example 37.a
 - Ch 38: Planets in Perihelion and in Aphelion
+  - [ ] Example 38.a
+  - [ ] Example 38.b
+  - [ ] Table 38.A
 - Ch 39: Passages through the nodes
+  - [ ] Eq 39.1
+  - [ ] Eq 39.2
+  - [ ] Eq 39.3
+  - [ ] Eq 39.4
+  - [ ] Case of parabolic orbit
+  - [ ] Example 39.a
+  - [ ] Example 39.b
+  - [ ] Example 39.c
 - Ch 40: Correction for Parallax
+  - [ ] Eq 40.1
+  - [ ] Eq 40.2
+  - [ ] Eq 40.3
+  - [ ] Eq 40.4
+  - [ ] Eq 40.5
+  - [ ] Eq 40.6
+  - [ ] Eq 40.7
+  - [ ] Example 40.a
+  - [ ] Exercise on p281
+  - [ ] Parallax in horizontal coordinates
+  - [ ] Parallax in ecliptical coordinates
 - Ch 41: Illuminated Fraction of the Disk and Magnitude of a Planet
 - Ch 42: Ephemeris for Physical Observations of Mars
 - Ch 43: Ephemeris for Physical Observations of Jupiter
