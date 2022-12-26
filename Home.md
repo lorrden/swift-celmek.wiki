@@ -286,20 +286,138 @@ From Meeus (second edition) we have:
   - [ ] Parallax in horizontal coordinates
   - [ ] Parallax in ecliptical coordinates
 - Ch 41: Illuminated Fraction of the Disk and Magnitude of a Planet
+  - [ ] Eq 41.1
+  - [ ] Eq 41.2
+  - [ ] Eq 41.3
+  - [ ] Eq 41.4
+  - [ ] Example 41.a
+  - [ ] Example 41.b
+  - [ ] Magnitude of planets
+  - [ ] Example 41.c
+  - [ ] Example 41.d
 - Ch 42: Ephemeris for Physical Observations of Mars
+  - [ ] Eq 42.1
+  - [ ] Eq 42.2
+  - [ ] Eq 42.3
+  - [ ] Eq 42.4
+  - [ ] Example 42.a
 - Ch 43: Ephemeris for Physical Observations of Jupiter
+  - [ ] Main method
+  - [ ] Example 43.a
+  - [ ] Lower accuracy
+  - [ ] Example 43.b
 - Ch 44: Positions of the Satellites of Jupiter
+  - [ ] Low accuracy
+  - [ ] Example 44.a
+  - [ ] High accuracy
+  - [ ] Example 44.b
 - Ch 45: The Ring of Saturn
+  - [ ] Eq 45.1 and method
+  - [ ] Example 45.a
 - Ch 46: Positions of the Satellites of Saturn
+  - [ ] Table 46.A
+  - [ ] Eq 46.1
+  - [ ] Eq 46.2
+  - [ ] Mimas
+  - [ ] Enceladus
+  - [ ] Tethys
+  - [ ] Dione
+  - [ ] Rhea
+  - [ ] Titan
+  - [ ] Hyperion
+  - [ ] Iapetus
+  - [ ] Differential light-time
+  - [ ] Perspective effect
+  - [ ] Example 46.a
 - Ch 47: Position of the Moon
+  - [ ] Eq 47.1
+  - [ ] Eq 47.2
+  - [ ] Eq 47.3
+  - [ ] Eq 47.4
+  - [ ] Eq 47.5
+  - [ ] Eq 47.6
+  - [ ] Table 47.A
+  - [ ] Table 47.B
+  - [ ] Example 47.a
+  - [ ] Eq 47.7
 - Ch 48: Illuminated Fraction of the Moon's Disk
+  - [ ] Eq 48.1
+  - [ ] Eq 48.2
+  - [ ] Eq 48.3
+  - [ ] Eq 48.4
+  - [ ] Eq 48.5
+  - [ ] Example 48.a
 - Ch 49: Phases of the Moon
+  - [ ] Eq 49.1
+  - [ ] Eq 49.2
+  - [ ] Eq 49.3
+  - [ ] Eq 49.4
+  - [ ] Eq 49.5
+  - [ ] Eq 49.6
+  - [ ] Eq 49.7
+  - [ ] Example 49.a
+  - [ ] Example 49.b
+  - [ ] Table 49.A
 - Ch 50: Perigee and Apogee of the Moon
+  - [ ] Eq 50.1
+  - [ ] Eq 50.2
+  - [ ] Eq 50.3
+  - [ ] Example 50.a
+  - [ ] Table 50.A
+  - [ ] Table 50.B
+  - [ ] Table 50.C
 - Ch 51: Passages of the Moon through the Nodes
+  - [ ] Eq 51.1
+  - [ ] Example 51.a
 - Ch 52: Maximum Declinations of the Moon
+  - [ ] Eq 52.1
+  - [ ] Table 52.A
+  - [ ] Table 52.B
+  - [ ] Example 52.a
+  - [ ] Example 52.b
+  - [ ] Example 52.c
 - Ch 53: Ephemeris for Physical Observations of the Moon
+  - [ ] Eq 53.1
+  - [ ] Eq 53.2
+  - [ ] Example 53.a
+  - [ ] Topocentric librations
+  - [ ] Selenographic position of the Sun
+  - [ ] Eq 53.3
+  - [ ] Eq 53.4
+  - [ ] Example 53.b
+  - [ ] Example 53.c
+  - [ ] Table 53.A
 - Ch 54: Eclipses
+  - [ ] Solar Eclipses
+    - [ ] Eq 54.1
+    - [ ] Eq 54.2
+  - [ ] Lunar Eclipses
+    - [ ] Eq 54.3
+    - [ ] Eq 54.4
+  - [ ] Example 54.a
+  - [ ] Example 54.b
+  - [ ] Example 54.c
+  - [ ] Example 54.d
+  - [ ] Exercise on p388
 - Ch 55: Semidiameters of the Sun, Moon and Planets
+  - [ ] Sun and Planets
+  - [ ] Moon
+  - [ ] Asteroids
 - Ch 56: Stellar Magnitudes
+  - [ ] Adding Stellar Magnitudes
+  - [ ] Example 56.a
+  - [ ] Example 56.b
+  - [ ] Example 56.c
+  - [ ] Brightness Ratio
+  - [ ] Example 56.d
+  - [ ] Example 56.e
+  - [ ] Distance and Absolute Magnitude
 - Ch 57: Binary Stars
+  - [ ] Example 57.a
+  - [ ] Eccentricity of apparent orbit
+  - [ ] Example 57.b
 - Ch 58: Calculation of a Planar Sundial
+  - [ ] Example 58.a
+  - [ ] Example 58.b
+  - [ ] Example 58.c
+  - [ ] Special cases
